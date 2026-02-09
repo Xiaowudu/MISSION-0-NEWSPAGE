@@ -123,6 +123,7 @@ nav input[type="checkbox"],
 .card-image {
   background: #e0e0e0;
   height: 220px;
+  width: 100%;
 }
 
 .card-body {
