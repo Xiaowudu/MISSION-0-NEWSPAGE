@@ -39,7 +39,5 @@ The desktop webpage:
 
 The mobile responsive:
 
-![phone](screenshots/iphone15pro.jpg)
-![phone](screenshots/iphoneMenu.jpg)
-![phone](screenshots/iphoneCards.jpg)
+<img src = "screenshots/iphone15pro.jpg" width = 200/>  <img src = "screenshots/iphoneMenu.jpg" width = 200/>  <img src = "screenshots/iphoneCards.jpg" width = 200/>
 
