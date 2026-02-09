@@ -46,8 +46,7 @@ function App() {
         <a href="#">Insights</a>
         <a href="#">Events</a>
         <a href="#" class="loginButton">Login</a>
-      </nav>
-      
+      </nav>     
     </header>
     
     <div class="hero">

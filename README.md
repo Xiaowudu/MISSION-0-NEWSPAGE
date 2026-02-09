@@ -1,18 +1,45 @@
 # Mission 0 Readme
 
-Replace me with an introduction to the project.
+This is a template digital news page for the Marketing Association New Zealand. 
+
+A single main page with mobile reponsive layout:
+* Header:
+  * profile image left
+  * navigation right (hambuger on mobile)
+* Hero Section:
+  * headline and background image
+  * search bar (search button under input on mobile)
+* News Cards:
+  * images + title + excerpt
+  * 3 columns on desktop, 1 column on monbile.
+
+The main page is written in src/App.js.
+
+The style is in src/style.css, including adapting mobile using media.
 
 ## Installation
 
-Replace me with the package manager you are using.
+This project is using React.
 
-Explaining how to install the project.
+To install the project:
 
 ```bash
 npm install
+```
+After install, run the app:
+```
 npm start
 ```
 
 ## More Details
 
-Replace me with more details about the project.
+The desktop webpage:
+
+![screenshot](screenshots/desktop.jpg)
+
+The mobile responsive:
+
+![phone](screenshots/iphone15pro.jpg)
+![phone](screenshots/iphoneMenu.jpg)
+![phone](screenshots/iphoneCards.jpg)
+
